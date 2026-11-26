@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795617420685,
+      "tag": "0000_smartpocket_finance",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795617581199,
+      "tag": "0001_safe_message_approval",
+      "breakpoints": true
+    }
+  ]
+}
